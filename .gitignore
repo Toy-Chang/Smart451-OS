@@ -1,0 +1,43 @@
+# Build output (rebuild with tools/build.sh; publish binaries as release assets instead)
+build/
+*.exe
+*.dll
+*.obj
+*.o
+
+# Device-side runtime data written by Smart451-OS / Probe / Diag
+# (logs can contain GPS positions; screenshots can contain phone names)
+data/
+music/
+*.log
+diag_*.txt
+probe_*.log
+
+# OEM copies, screenshots and card inventories produced by the tools
+# (RoadRover / Careland copyright, personal data such as GPS, phone name, contacts)
+analysis/
+capture/
+oem/
+*.bmp
+*.csv
+*.cld
+*.dat
+*.hv
+*.orig
+
+# Local tool environments
+.venv/
+__pycache__/
+*.pyc
+
+# macOS / editor noise
+.DS_Store
+._*
+.Spotlight-V100/
+.fseventsd/
+.Trashes
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
